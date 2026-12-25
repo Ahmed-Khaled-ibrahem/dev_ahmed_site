@@ -2,12 +2,12 @@
 export const site = {
   name: "Ahmed Khaled",
   fullName: "Ahmed Khaled Ibrahim",
-  jobTitle: "Software and hardware engineer",
+  jobTitle: "Mobile developer",
   url: "https://dev-ahmed.com",
   /** Browser tab and search result title of the home page. */
   title: "Ahmed Khaled | Flutter, IoT & Embedded Systems Engineer",
   description:
-    "Ahmed Khaled is a software and hardware engineer in Alexandria, Egypt, building Flutter apps, websites, IoT devices and embedded systems.",
+    "Ahmed Khaled is a mobile developer in Alexandria, Egypt, who also builds IoT products: Flutter apps for iOS and Android, websites and embedded systems.",
   city: "Alexandria",
   country: "Egypt",
   countryCode: "EG",
@@ -19,6 +19,9 @@ export const site = {
 
   email: "ahmedkhaledibrahem@gmail.com",
   whatsapp: "https://wa.me/201288534459",
+  /** Already typed in the chat when someone opens WhatsApp from the site. */
+  whatsappMessage:
+    "Hi Ahmed, I found you through your website and would like to talk about a project.",
   telegram: "https://t.me/iotwithahmed",
   /** Cal.com event shown in the booking section. */
   calLink: "ahmed-khaled/30min",

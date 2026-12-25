@@ -45,7 +45,7 @@ export default function HomePage() {
 
 function About() {
   return (
-    <Section id="about" title="The engineer behind the screen">
+    <Section id="about" title="The engineer behind the screen" deep>
       <div className="grid items-center gap-12 md:grid-cols-[auto_1fr] lg:gap-24">
         <div className="animate-reveal relative mx-auto aspect-[2/3] w-60 overflow-hidden rounded-full lg:w-80">
           <Image
@@ -63,7 +63,7 @@ function About() {
           <dl className="mt-10 grid grid-cols-3 gap-6 sm:mt-12">
             {stats.map(({ value, suffix, label }) => (
               <div key={label} className="animate-reveal flex flex-col-reverse justify-end">
-                <dt className="mt-1 text-muted">{label}</dt>
+                <dt className="mt-1 text-deep-muted">{label}</dt>
                 <dd className="display text-4xl tabular-nums sm:text-5xl">
                   <CountUp value={value} suffix={suffix} />
                 </dd>
@@ -71,7 +71,7 @@ function About() {
             ))}
           </dl>
           <div className="animate-reveal mt-10">
-            <ButtonLink href={site.cv} look="primary" download>
+            <ButtonLink href={site.cv} look="light" download>
               Download my CV
               <DownloadIcon />
             </ButtonLink>
@@ -263,9 +263,10 @@ function Workflow() {
 }
 
 function Contact() {
+  const whatsappUrl = `${site.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`;
   const ways = [
     { label: "Email", text: site.email, url: `mailto:${site.email}` },
-    { label: "WhatsApp", text: "Send a message", url: site.whatsapp },
+    { label: "WhatsApp", text: "Send a message", url: whatsappUrl },
     { label: "Telegram", text: "Send a message", url: site.telegram },
   ];
 

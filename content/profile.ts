@@ -1,35 +1,22 @@
 /** The written content of the home page. */
 
 export const about =
-  "I’m Ahmed, a software and hardware engineer based in Alexandria, Egypt. I work across the full stack: mobile apps, web platforms, embedded systems and AI integrations. I started with microcontrollers and circuits, grew into mobile and web development, and never stopped combining both worlds. I take on projects I can genuinely deliver, communicate clearly throughout, and care about the final result as much as you do.";
+  "I’m Ahmed, a mobile developer based in Alexandria, Egypt, who also builds IoT products. I work across the full stack: mobile apps, web platforms, embedded systems and AI integrations. I started with microcontrollers and circuits, grew into mobile and web development, and never stopped combining both worlds. I take on projects I can genuinely deliver, communicate clearly throughout, and care about the final result as much as you do.";
 
 export const stats = [
   { value: 6, suffix: "+", label: "years of experience" },
-  { value: 120, suffix: "+", label: "projects delivered" },
+  { value: 120, suffix: "+", label: "freelance and client projects" },
   { value: 100, suffix: "%", label: "client satisfaction" },
 ];
 
+/** Newest first. */
 export const career = [
   {
-    year: "2019",
-    place: "Fiverr",
-    role: "Electronics engineer",
-    kind: "Freelance",
-    text: "Designed and developed custom Arduino and ESP32 solutions, including IoT systems, automation projects, sensor integration and wireless communication. Delivered them end to end, from concept and hardware design to firmware and deployment.",
-  },
-  {
-    year: "2022",
-    place: "Egyptian Space Agency (EgSA)",
-    role: "Python developer",
-    kind: "Full-time, competition",
-    text: "Developed Python desktop applications with Tkinter and helped integrate Raspberry Pi and camera-based systems for a CubeSat project. The team’s solution won 1st place in the CubeSat competition.",
-  },
-  {
-    year: "2022",
-    place: "EME Borg El Arab",
-    role: "IoT ambassador",
-    kind: "Internship",
-    text: "Completed an internship in embedded systems, sensors and connected devices, then became an ambassador. Trained students and professionals in IoT, and worked on smart solutions and automation for companies and industrial facilities.",
+    year: "2025",
+    place: "Ielectrony",
+    role: "Flutter developer and IT consultant",
+    kind: "Remote",
+    text: "Built iElectrony Hub, a Flutter marketplace where clients find engineers, chat with them and pay in the app. It is live on the App Store and Google Play. I also advise clients and build Flutter apps that connect to ESP32 hardware.",
   },
   {
     year: "2024",
@@ -39,11 +26,25 @@ export const career = [
     text: "Completed one year of service, building discipline, resilience and teamwork, and learning to stay focused and responsible under pressure.",
   },
   {
-    year: "2025",
-    place: "Ielectrony",
-    role: "Engineering consultant",
-    kind: "Remote",
-    text: "Providing technical guidance and helping design and build IoT solutions, mobile apps and web platforms. Working with clients and development teams to turn ideas into reliable, scalable products.",
+    year: "2022",
+    place: "EME Borg El Arab",
+    role: "IoT ambassador",
+    kind: "Internship",
+    text: "Completed an internship in embedded systems, sensors and connected devices, then became an ambassador. Trained students and professionals in IoT, and worked on smart solutions and automation for companies and industrial facilities.",
+  },
+  {
+    year: "2022",
+    place: "Egyptian Space Agency (EgSA)",
+    role: "Python developer",
+    kind: "Full-time, competition",
+    text: "Developed Python desktop applications with Tkinter and helped integrate Raspberry Pi and camera-based systems for a CubeSat project. The team’s solution won 1st place in the CubeSat competition.",
+  },
+  {
+    year: "2019",
+    place: "Fiverr",
+    role: "Electronics engineer",
+    kind: "Freelance",
+    text: "Designed and developed custom Arduino and ESP32 solutions, including IoT systems, automation projects, sensor integration and wireless communication. Delivered them end to end, from concept and hardware design to firmware and deployment.",
   },
 ];
 

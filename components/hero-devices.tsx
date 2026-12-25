@@ -59,7 +59,7 @@ const bars = [40, 62, 50, 78, 98];
 function Website() {
   return (
     <svg viewBox="0 0 480 320" className="block w-full">
-      <rect width="480" height="320" rx="18" fill="#f3f7f9" />
+      <rect width="480" height="320" rx="18" fill="#ffffff" />
       <path d="M0 40V18A18 18 0 0 1 18 0h444a18 18 0 0 1 18 18v22Z" fill="#dbe6ec" />
       {[22, 40, 58].map((x) => (
         <circle key={x} cx={x} cy="20" r="5" fill="#a9bfca" />
@@ -74,7 +74,7 @@ function Website() {
       <rect x="32" y="170" width="78" height="26" rx="13" fill="#c41f3a" />
 
       {/* Chart */}
-      <rect x="226" y="64" width="226" height="150" rx="14" fill="#ffffff" />
+      <rect x="226" y="64" width="226" height="150" rx="14" fill="#edf3f6" />
       {bars.map((height, index) => (
         <rect
           key={index}
@@ -91,7 +91,7 @@ function Website() {
 
       {[32, 176, 320].map((x) => (
         <g key={x}>
-          <rect x={x} y="234" width="132" height="62" rx="12" fill="#ffffff" />
+          <rect x={x} y="234" width="132" height="62" rx="12" fill="#edf3f6" />
           <rect x={x + 14} y="250" width="60" height="8" rx="4" fill="#7f9aa8" />
           <rect x={x + 14} y="268" width="92" height="8" rx="4" fill="#d3dfe5" />
         </g>

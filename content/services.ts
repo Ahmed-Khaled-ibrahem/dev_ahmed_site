@@ -24,9 +24,9 @@ export const services: Service[] = [
     name: "Mobile app development",
     summary: "Native-quality apps for iOS and Android, built with Flutter.",
     points: ["iOS and Android apps", "Responsive layouts", "Real-time cloud backend"],
-    title: "Flutter App Developer for iOS and Android",
+    title: "Mobile App Developer for iOS and Android",
     description:
-      "Hire Flutter developer Ahmed Khaled for iOS and Android apps with real-time backends, payments, chat and Bluetooth. See published apps and book a call.",
+      "Hire mobile developer Ahmed Khaled for Flutter apps on iOS and Android, with live data, payments, chat and Bluetooth. See published apps and book a call.",
     headline: "Flutter apps for iOS and Android",
     intro:
       "I design and build mobile apps with Flutter, so one codebase serves both iPhone and Android. That covers the screens, the backend behind them and, when your product needs it, the hardware they talk to.",

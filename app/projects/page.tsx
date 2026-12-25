@@ -10,7 +10,7 @@ import { getProjects } from "@/lib/projects";
 import { projectListStructuredData } from "@/lib/structured-data";
 
 const description =
-  "Mobile apps, websites and IoT projects by Flutter and embedded systems engineer Ahmed Khaled, with screenshots, features, tech used and links to try them.";
+  "Mobile apps, websites and IoT projects by mobile developer Ahmed Khaled, with screenshots, features, tech used and links to try them.";
 
 // Filtered views (/projects?category=…) all point search engines to this address.
 export const metadata: Metadata = pageMetadata({
