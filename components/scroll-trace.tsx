@@ -19,7 +19,7 @@ export function ScrollTrace({ children }: { children: ReactNode }) {
         className="absolute top-2 bottom-0 left-[5px] w-0.5 rounded-full bg-border"
       >
         <motion.div
-          className="size-full origin-top rounded-full bg-accent"
+          className="size-full origin-top rounded-full bg-accent-fill"
           style={{ scaleY }}
         />
       </div>

@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 const looks = {
   /** Filled red. Use it for one main action per group. */
-  primary: "border-transparent bg-accent text-on-accent hover:brightness-110",
+  primary: "border-transparent bg-accent-fill text-on-accent hover:brightness-110",
   plain: "border-border bg-surface hover:border-muted",
   /** For use on the petrol panels. */
   deep: "border-deep-border hover:border-on-deep hover:bg-white/10",

@@ -8,9 +8,11 @@
   --muted: #496370;
   --border: #d3dfe5;
   --accent: #c41f3a;
+  /* Buttons and dots: the same tie red, with white text, in both themes. */
+  --accent-fill: #c41f3a;
   --on-accent: #ffffff;
 
-  /* The petrol panels (hero and contact) look the same in both themes. */
+  /* The petrol panels look the same in both themes. */
   --deep: #00406b;
   --deep-edge: #002c4c;
   --on-deep: #f1f8fb;
@@ -30,8 +32,8 @@
   --foreground: #e9f2f6;
   --muted: #9cb4c0;
   --border: #1c3645;
-  --accent: #ff8296;
-  --on-accent: #2b030b;
+  /* Red text, a little brighter so it stays readable on dark. */
+  --accent: #f4484a;
 
   --deep: #003a61;
   --deep-edge: #00263f;
@@ -50,6 +52,7 @@
   --color-muted: var(--muted);
   --color-border: var(--border);
   --color-accent: var(--accent);
+  --color-accent-fill: var(--accent-fill);
   --color-on-accent: var(--on-accent);
   --color-deep: var(--deep);
   --color-on-deep: var(--on-deep);
@@ -67,9 +70,6 @@
 
 /* Makes Tailwind's dark: prefix follow the theme switch instead of the OS. */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
-
-/* Wide landscape screens: the only ones that show the devices in the hero. */
-@custom-variant wide (@media (width >= 64rem) and (orientation: landscape));
 
 /* Shared page column for the header, content and footer. */
 @utility page-width {
@@ -117,126 +117,6 @@
       animation-timeline: view();
       animation-range: entry 0px entry 140px;
     }
-  }
-}
-
-/* The devices in the hero: slide up once, then float. */
-@utility animate-arrive {
-  @media (prefers-reduced-motion: no-preference) {
-    animation: arrive 1100ms var(--ease-settle) backwards;
-  }
-}
-
-@utility animate-float {
-  @media (prefers-reduced-motion: no-preference) {
-    animation: float 7s ease-in-out infinite alternate;
-  }
-}
-
-@keyframes arrive {
-  from {
-    opacity: 0;
-    transform: translateY(140px);
-  }
-}
-
-@keyframes float {
-  from {
-    transform: translateY(-7px);
-  }
-  to {
-    transform: translateY(7px);
-  }
-}
-
-/*
- * The shared 7 second loop of the hero devices: on from 12% to 70%, then off.
- * Without animation (reduced motion) everything simply stays switched on.
- */
-.demo-knob {
-  transform: translateX(16px);
-}
-.demo-track {
-  fill: #c41f3a;
-}
-.demo-dial {
-  stroke-dashoffset: 28;
-}
-.demo-idle {
-  opacity: 0;
-}
-.demo-bar {
-  transform-box: fill-box;
-  transform-origin: bottom;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .demo-knob {
-    animation: demo-knob 7s ease-in-out infinite both;
-  }
-  .demo-track {
-    animation: demo-track 7s ease-in-out infinite both;
-  }
-  .demo-dial {
-    animation: demo-dial 7s ease-in-out infinite both;
-  }
-  .demo-light {
-    animation: demo-light 7s ease-in-out infinite both;
-  }
-  .demo-idle {
-    animation: demo-idle 7s ease-in-out infinite both;
-  }
-  .demo-bar {
-    animation: demo-bar 7s ease-in-out infinite both;
-  }
-}
-
-@keyframes demo-knob {
-  0%, 10%, 74%, 100% {
-    transform: translateX(0);
-  }
-  14%, 70% {
-    transform: translateX(16px);
-  }
-}
-@keyframes demo-track {
-  0%, 10%, 74%, 100% {
-    fill: #b7cad4;
-  }
-  14%, 70% {
-    fill: #c41f3a;
-  }
-}
-@keyframes demo-dial {
-  0%, 12%, 80%, 100% {
-    stroke-dashoffset: 72;
-  }
-  28%, 72% {
-    stroke-dashoffset: 28;
-  }
-}
-@keyframes demo-light {
-  0%, 20%, 76%, 100% {
-    opacity: 0;
-  }
-  23%, 72% {
-    opacity: 1;
-  }
-}
-@keyframes demo-idle {
-  0%, 20%, 76%, 100% {
-    opacity: 1;
-  }
-  23%, 72% {
-    opacity: 0;
-  }
-}
-@keyframes demo-bar {
-  0%, 22%, 84%, 100% {
-    transform: scaleY(0.4);
-  }
-  36%, 74% {
-    transform: scaleY(1);
   }
 }
 
@@ -351,7 +231,7 @@
   }
 
   ::selection {
-    background: var(--accent);
+    background: var(--accent-fill);
     color: var(--on-accent);
   }
 }

@@ -61,3 +61,9 @@ export const MenuIcon = ({ open }: { open: boolean }) => (
     <path d={open ? "m6 6 12 12M18 6 6 18" : "M4 8h16M4 16h16"} />
   </Icon>
 );
+
+export const StarIcon = () => (
+  <svg viewBox="0 0 24 24" className="size-5 shrink-0" fill="currentColor" aria-hidden="true">
+    <path d="m12 2.5 2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.3-6 3.3 1.3-6.7-5-4.6 6.8-.8Z" />
+  </svg>
+);

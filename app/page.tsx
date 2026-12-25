@@ -121,7 +121,7 @@ function Projects() {
             </span>
           )}
         </span>
-        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-accent text-on-accent">
+        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-accent-fill text-on-accent">
           <ArrowRightIcon />
         </span>
       </Link>
@@ -153,7 +153,7 @@ function Services() {
                   </li>
                 ))}
               </ul>
-              <span className="hidden size-12 place-items-center rounded-full border border-border transition-colors group-hover:border-transparent group-hover:bg-accent group-hover:text-on-accent md:grid">
+              <span className="hidden size-12 place-items-center rounded-full border border-border transition-colors group-hover:border-transparent group-hover:bg-accent-fill group-hover:text-on-accent md:grid">
                 <ArrowRightIcon />
               </span>
             </Link>
@@ -182,7 +182,7 @@ function Career() {
               <li key={place} className="animate-reveal relative pl-10">
                 <span
                   aria-hidden="true"
-                  className="absolute top-2 left-0 size-3 rounded-full bg-accent ring-4 ring-background"
+                  className="absolute top-2 left-0 size-3 rounded-full bg-accent-fill ring-4 ring-background"
                 />
                 <p className="font-semibold text-accent">{year}</p>
                 <h3 className="mt-1 text-2xl font-bold tracking-tight">{place}</h3>
