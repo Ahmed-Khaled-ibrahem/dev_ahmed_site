@@ -1,0 +1,39 @@
+{
+  "name": "Electronics",
+  "tagline": "A pocket lab for electronics makers",
+  "description": "Calculators, pinouts, Arduino lessons and wireless tools in one app, in English and Arabic.",
+  "categories": ["mobile", "iot"],
+  "status": "live",
+  "featured": true,
+  "order": 1,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "home.jpg", "alt": "Home screen with calculators, lessons, reference, BLE, gamepad and MQTT", "type": "phone" },
+    { "src": "calculator.jpg", "alt": "Resistor color calculator with a four-band resistor", "type": "phone" },
+    { "src": "lessons.jpg", "alt": "Arduino lessons grouped into folders", "type": "phone" },
+    { "src": "pinout.jpg", "alt": "Arduino Uno R3 pinout diagram and specifications", "type": "phone" },
+    { "src": "code.jpg", "alt": "Arduino code example for an I2C character LCD", "type": "phone" },
+    { "src": "mqtt.jpg", "alt": "Adding a board to the MQTT terminal", "type": "phone" },
+    { "src": "calculator-dark.jpg", "alt": "RC time constant calculator with a charging curve, in dark mode", "type": "phone" },
+    { "src": "home-dark.jpg", "alt": "Home screen in dark mode", "type": "phone" }
+  ],
+  "year": 2026,
+  "role": "Design and development",
+  "tech": ["Flutter", "Dart", "Riverpod", "Kotlin", "Bluetooth LE", "MQTT", "Sentry"],
+  "problem": "Building a circuit often means jumping between a calculator, a pinout diagram, a tutorial and a separate app to talk to the board.",
+  "solution": "Electronics puts those tools in one app. Calculators and articles are stored on the device, and one terminal design works over Bluetooth LE, Bluetooth Classic and MQTT. A custom Kotlin channel adds support for HC-05 and HC-06 modules on Android.",
+  "features": [
+    "23 calculators that accept values the way makers write them, such as 4k7 or 100n",
+    "60 reference articles with pinouts, parts, wiring and code",
+    "47 short lessons adapted from the Arduino documentation",
+    "Terminals for BLE, Bluetooth Classic (Android) and MQTT devices",
+    "A Bluetooth gamepad for robots, cars and other projects",
+    "English and Arabic with full right-to-left support",
+    "Layouts for phones, foldables, tablets and desktop"
+  ],
+  "links": {
+    "appStore": "https://apps.apple.com/app/id6847585817",
+    "github": "https://github.com/Ahmed-Khaled-ibrahem/electronics"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Sakina",
+  "tagline": "A smart prayer mat and its companion app",
+  "description": "Sensors in the mat follow the prayer and count each sujood. The app shows the result with prayer times, Qibla, azkar and exercises.",
+  "categories": ["mobile", "iot"],
+  "status": "open-source",
+  "featured": true,
+  "order": 4,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "home.jpg", "alt": "Home screen with a countdown to Asr and the five daily prayers", "type": "phone" },
+    { "src": "mat.jpg", "alt": "Smart prayer mat prototype with its seven sensors outlined in red", "type": "poster" },
+    { "src": "calendar.jpg", "alt": "Calendar with daily progress rings, in the dark theme", "type": "phone" },
+    { "src": "qibla.jpg", "alt": "Qibla compass in the dark theme", "type": "phone" },
+    { "src": "zikr-reader.jpg", "alt": "Morning azkar reader with a tap counter", "type": "phone" },
+    { "src": "exercises.jpg", "alt": "List of breathing exercises for after salah", "type": "phone" },
+    { "src": "nawafel.jpg", "alt": "Home screen with the voluntary prayers, in the dark theme", "type": "phone" },
+    { "src": "home-arabic.jpg", "alt": "Home screen in Arabic with right-to-left layout", "type": "phone" }
+  ],
+  "year": 2025,
+  "role": "Hardware, firmware and mobile app development",
+  "tech": ["Flutter", "ESP32", "Firebase", "Riverpod", "Arduino C++", "AlAdhan API"],
+  "problem": "It is easy to lose count during prayer: was that one sujood or two? A phone in front of the worshipper would only be a distraction.",
+  "solution": "This working prototype puts seven pressure sensors in the mat, where the forehead, hands, knees and feet rest. An ESP32 counts each sujood, shows it on a small display and sends the result to the app, which turns it into a calendar of progress.",
+  "features": [
+    "Sujood counting for prayers of 2, 3 or 4 rak’ahs, with buzzer and vibration alerts",
+    "Prayer times for your city with a live countdown",
+    "Separate timelines and reminders for daily prayers and nawafel",
+    "Qibla compass that changes colour when you face the right way",
+    "Morning, evening and after-salah azkar with a tap counter",
+    "Stretching and breathing exercises for after salah",
+    "English and Arabic, with light and dark themes"
+  ],
+  "links": {
+    "github": "https://github.com/Ahmed-Khaled-ibrahem/sakina"
+  }
+}

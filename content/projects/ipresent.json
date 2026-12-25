@@ -1,0 +1,38 @@
+{
+  "name": "iPresent",
+  "tagline": "Automatic class attendance over Bluetooth",
+  "description": "A university app that marks students present when their phone is near the classroom’s Bluetooth beacon, while the instructor watches the list live.",
+  "categories": ["mobile", "iot"],
+  "status": "open-source",
+  "featured": true,
+  "order": 5,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "home.jpg", "alt": "Student home screen with the beacon status and today’s classes", "type": "phone" },
+    { "src": "live-attendance.jpg", "alt": "Instructor’s live attendance list during a session", "type": "phone" },
+    { "src": "attendance.jpg", "alt": "Student’s absence hours for each course", "type": "phone" },
+    { "src": "absence-warning.jpg", "alt": "Course page with a first warning at 7 of 10 absence hours", "type": "phone" },
+    { "src": "manual-attendance.jpg", "alt": "Manual attendance with present, late and absent buttons", "type": "phone" },
+    { "src": "all-students.jpg", "alt": "Instructor’s view of absence levels for all students in a course", "type": "phone" },
+    { "src": "excuse.jpg", "alt": "Submitted excuses with their review status", "type": "phone" },
+    { "src": "notifications.jpg", "alt": "Notifications about attendance, excuses and class changes", "type": "phone" }
+  ],
+  "year": 2026,
+  "role": "Mobile app development",
+  "tech": ["Flutter", "Firebase", "Bluetooth LE", "Riverpod", "Cloud Firestore"],
+  "problem": "Taking attendance by hand uses up lecture time, and one student can easily sign in for another.",
+  "solution": "Each classroom has a Bluetooth beacon that the student’s phone detects during class. The app checks that the phone is close and looks for it in both parts of the session. Each account is linked to one phone, which makes it harder to check in for a friend.",
+  "features": [
+    "Automatic attendance: present, partial, late or absent",
+    "Live attendance list for instructors, with manual entry when needed",
+    "Absence warnings before a student reaches the course limit",
+    "Excuses sent as a note or a PDF, then approved or rejected by the instructor",
+    "Online classes, with attendance imported from a Microsoft Teams file",
+    "Course attendance exported to Excel",
+    "Admin tools for courses, sections, schedules and user profiles"
+  ],
+  "links": {
+    "github": "https://github.com/Ahmed-Khaled-ibrahem/iPresent"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Smart Bag",
+  "tagline": "The parent’s app for a connected school bag",
+  "description": "An ESP32 in the bag measures weight, location and impacts. The Android app shows them live and sounds an alarm when the bag reports an SOS, a fall or a crash.",
+  "categories": ["mobile", "iot"],
+  "status": "open-source",
+  "featured": true,
+  "order": 2,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "home.jpg", "alt": "Home screen with the child’s details, bag weight, location and last events", "type": "phone" },
+    { "src": "bag-info.jpg", "alt": "Bag info screen showing 1.0 kg of a 1.9 kg limit", "type": "phone" },
+    { "src": "map.jpg", "alt": "Full-screen map with the bag’s position", "type": "phone" },
+    { "src": "kid-info.jpg", "alt": "Kid info screen with the recommended maximum bag weight", "type": "phone" },
+    { "src": "home-arabic.jpg", "alt": "Home screen in Arabic with the dark theme", "type": "phone" },
+    { "src": "bag-info-arabic.jpg", "alt": "Bag info screen in Arabic with the dark theme", "type": "phone" },
+    { "src": "kid-info-arabic.jpg", "alt": "Kid info screen in Arabic with the dark theme", "type": "phone" },
+    { "src": "settings.jpg", "alt": "Settings screen with theme and language choices", "type": "phone" }
+  ],
+  "year": 2026,
+  "role": "Mobile app design and development",
+  "tech": ["Flutter", "Riverpod", "Firebase Realtime Database", "Firebase Cloud Messaging", "OpenStreetMap", "ESP32"],
+  "problem": "Parents cannot easily tell whether a school bag is too heavy, where it is, or whether something has happened on the way.",
+  "solution": "The bag sends its readings to Firebase and the app shows them live. The app works out a weight limit from the child’s age, height and weight, and the bag can read the same limit, so both judge “too heavy” the same way.",
+  "features": [
+    "Live bag weight, shown as safe, near the limit or too heavy",
+    "Live location on a map, with moving or resting status",
+    "SOS, fall and crash alerts with an alarm that repeats until the parent responds",
+    "Alert history with the sensor readings for each event",
+    "English and Arabic, with light and dark themes"
+  ],
+  "links": {
+    "github": "https://github.com/Ahmed-Khaled-ibrahem/smart_bag"
+  }
+}

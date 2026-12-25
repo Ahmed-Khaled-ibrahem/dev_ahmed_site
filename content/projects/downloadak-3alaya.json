@@ -1,0 +1,38 @@
+{
+  "name": "Downloadak 3alaya",
+  "tagline": "A bilingual catalogue and ordering web app",
+  "description": "Customers browse a media catalogue in Arabic or English, fill a cart measured in gigabytes and order it for delivery on a hard drive.",
+  "categories": ["web"],
+  "status": "live",
+  "featured": true,
+  "order": 6,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "phone-home.jpg", "alt": "Home page on a phone with categories", "type": "phone" },
+    { "src": "phone-filters.jpg", "alt": "Search filters and results on a phone", "type": "phone" },
+    { "src": "phone-catalogue.jpg", "alt": "Catalogue on a phone with prices and ratings, in Arabic", "type": "phone" },
+    { "src": "phone-item.jpg", "alt": "Item details on a phone, in Arabic", "type": "phone" },
+    { "src": "catalogue.jpg", "alt": "Catalogue in English, filtered by category and sorted by rating, with the dark theme", "type": "wide" },
+    { "src": "catalogue-arabic.jpg", "alt": "The same catalogue mirrored for Arabic with the light theme", "type": "wide" },
+    { "src": "browse.jpg", "alt": "Home page with categories, genres and recently added titles", "type": "wide" }
+  ],
+  "year": 2026,
+  "role": "Full-stack web development",
+  "tech": ["Flutter Web", "Riverpod", "Supabase", "PostgreSQL", "go_router"],
+  "problem": "Many people would rather receive a large library on a hard drive than download it over a slow or limited connection. That needs an unusual shop, where the price depends on size in GB.",
+  "solution": "A Flutter web app with a Supabase backend. The cart shows its total size and price live and stays in sync across devices, filters are kept in the URL so any search can be shared, and the server has the final word on prices.",
+  "features": [
+    "Arabic search that ignores spelling variants and diacritics",
+    "Shareable filters by category, genre and quality, with five ways to sort",
+    "Cart with live total size, price and a breakdown by category",
+    "Favourites, order history and one-tap reorder",
+    "Sign-up with a one-time email code, and Google sign-in",
+    "Admin area for orders, catalogue items, statistics and earnings",
+    "Arabic and English with full right-to-left layout, in light and dark themes"
+  ],
+  "links": {
+    "website": "https://downlodak3alaya.eg-app.online/",
+    "github": "https://github.com/Ahmed-Khaled-ibrahem/downloadak3alaya"
+  }
+}

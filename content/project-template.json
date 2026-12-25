@@ -1,0 +1,28 @@
+{
+  "name": "Project name",
+  "tagline": "One short line that says what it does",
+  "description": "",
+  "categories": ["mobile"],
+  "status": "in-progress",
+  "featured": false,
+  "order": 100,
+  "icon": "icon.png",
+  "cover": "",
+  "screenshots": [
+    { "src": "home.png", "alt": "Describe what the screen shows", "type": "phone" },
+    { "src": "dashboard.png", "alt": "Describe what the screen shows", "type": "wide" }
+  ],
+  "year": null,
+  "role": "",
+  "tech": [],
+  "problem": "",
+  "solution": "",
+  "features": [],
+  "links": {
+    "appStore": "",
+    "googlePlay": "",
+    "website": "",
+    "github": "",
+    "video": ""
+  }
+}

@@ -1,26 +1,357 @@
 @import "tailwindcss";
 
+/* ---- Colors: petrol blue and tie red, both taken from the portrait ---- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3f7f9;
+  --surface: #ffffff;
+  --foreground: #08222f;
+  --muted: #496370;
+  --border: #d3dfe5;
+  --accent: #c41f3a;
+  --on-accent: #ffffff;
+
+  /* The petrol panels (hero and contact) look the same in both themes. */
+  --deep: #00406b;
+  --deep-edge: #002c4c;
+  --on-deep: #f1f8fb;
+  --deep-muted: #b4d0de;
+  --deep-border: #ffffff2e;
+
+  --status-live: #1b8a4b;
+  --status-open-source: #7a45c9;
+  --status-in-progress: #b86e00;
+  --status-client-work: #1f6fb0;
+  --status-retired: #7b8190;
+}
+
+[data-theme="dark"] {
+  --background: #05141d;
+  --surface: #0c222f;
+  --foreground: #e9f2f6;
+  --muted: #9cb4c0;
+  --border: #1c3645;
+  --accent: #ff8296;
+  --on-accent: #2b030b;
+
+  --deep: #003a61;
+  --deep-edge: #00263f;
+
+  --status-live: #4cc684;
+  --status-open-source: #bd9bf5;
+  --status-in-progress: #eba63c;
+  --status-client-work: #7cbdf0;
+  --status-retired: #8b92a3;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-deep: var(--deep);
+  --color-on-deep: var(--on-deep);
+  --color-deep-muted: var(--deep-muted);
+  --color-deep-border: var(--deep-border);
+  --color-status-live: var(--status-live);
+  --color-status-open-source: var(--status-open-source);
+  --color-status-in-progress: var(--status-in-progress);
+  --color-status-client-work: var(--status-client-work);
+  --color-status-retired: var(--status-retired);
+
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --ease-settle: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Makes Tailwind's dark: prefix follow the theme switch instead of the OS. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Wide landscape screens: the only ones that show the devices in the hero. */
+@custom-variant wide (@media (width >= 64rem) and (orientation: landscape));
+
+/* Shared page column for the header, content and footer. */
+@utility page-width {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 76rem;
+  padding-inline: 1.25rem;
+
+  @variant sm {
+    padding-inline: 2.5rem;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Large headlines. */
+@utility display {
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+@utility deep-panel {
+  color: var(--on-deep);
+  background: radial-gradient(
+    120% 100% at 75% 40%,
+    var(--deep),
+    var(--deep-edge)
+  );
+}
+
+/* ---- Entrance animations. Not defined at all with reduced motion. ---- */
+
+/* On load. Only moves, so the text is painted (and measured) right away. */
+@utility animate-rise {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: rise 800ms var(--ease-settle) backwards;
+  }
+}
+
+/* On scroll, without JavaScript. Other browsers simply show the content. */
+@utility animate-reveal {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: reveal linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0px entry 140px;
+    }
+  }
+}
+
+/* The devices in the hero: slide up once, then float. */
+@utility animate-arrive {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: arrive 1100ms var(--ease-settle) backwards;
+  }
+}
+
+@utility animate-float {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: float 7s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(140px);
+  }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(-7px);
+  }
+  to {
+    transform: translateY(7px);
+  }
+}
+
+/*
+ * The shared 7 second loop of the hero devices: on from 12% to 70%, then off.
+ * Without animation (reduced motion) everything simply stays switched on.
+ */
+.demo-knob {
+  transform: translateX(16px);
+}
+.demo-track {
+  fill: #c41f3a;
+}
+.demo-dial {
+  stroke-dashoffset: 28;
+}
+.demo-idle {
+  opacity: 0;
+}
+.demo-bar {
+  transform-box: fill-box;
+  transform-origin: bottom;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .demo-knob {
+    animation: demo-knob 7s ease-in-out infinite both;
+  }
+  .demo-track {
+    animation: demo-track 7s ease-in-out infinite both;
+  }
+  .demo-dial {
+    animation: demo-dial 7s ease-in-out infinite both;
+  }
+  .demo-light {
+    animation: demo-light 7s ease-in-out infinite both;
+  }
+  .demo-idle {
+    animation: demo-idle 7s ease-in-out infinite both;
+  }
+  .demo-bar {
+    animation: demo-bar 7s ease-in-out infinite both;
+  }
+}
+
+@keyframes demo-knob {
+  0%, 10%, 74%, 100% {
+    transform: translateX(0);
+  }
+  14%, 70% {
+    transform: translateX(16px);
+  }
+}
+@keyframes demo-track {
+  0%, 10%, 74%, 100% {
+    fill: #b7cad4;
+  }
+  14%, 70% {
+    fill: #c41f3a;
+  }
+}
+@keyframes demo-dial {
+  0%, 12%, 80%, 100% {
+    stroke-dashoffset: 72;
+  }
+  28%, 72% {
+    stroke-dashoffset: 28;
+  }
+}
+@keyframes demo-light {
+  0%, 20%, 76%, 100% {
+    opacity: 0;
+  }
+  23%, 72% {
+    opacity: 1;
+  }
+}
+@keyframes demo-idle {
+  0%, 20%, 76%, 100% {
+    opacity: 1;
+  }
+  23%, 72% {
+    opacity: 0;
+  }
+}
+@keyframes demo-bar {
+  0%, 22%, 84%, 100% {
+    transform: scaleY(0.4);
+  }
+  36%, 74% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(24px);
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(36px);
+  }
+}
+
+/* ---- Page changes (see page-transition.tsx) ---- */
+::view-transition {
+  pointer-events: none;
+}
+
+.site-header {
+  view-transition-name: site-header;
+}
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+::view-transition-old(.page) {
+  animation: page-fade 140ms ease-in both reverse;
+}
+::view-transition-new(.page) {
+  animation:
+    page-fade 260ms ease-out 100ms both,
+    page-lift 460ms var(--ease-settle) both;
+}
+
+/* A project cover grows from its card into the project page. */
+::view-transition-group(.cover) {
+  animation-duration: 480ms;
+  animation-timing-function: var(--ease-settle);
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes page-lift {
+  from {
+    transform: translateY(20px);
+  }
+}
+
+/* ---- Theme change: a growing circle (see theme-switch.tsx) ---- */
+[data-theme-switching] .site-header {
+  view-transition-name: none;
+}
+[data-theme-switching]::view-transition-old(root) {
+  animation: none;
+}
+[data-theme-switching]::view-transition-new(root) {
+  animation: theme-reveal 550ms ease-in-out;
+  mix-blend-mode: normal;
+}
+@keyframes theme-reveal {
+  from {
+    clip-path: circle(0 at var(--reveal-center));
+  }
+  to {
+    clip-path: circle(var(--reveal-radius) at var(--reveal-center));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
 }

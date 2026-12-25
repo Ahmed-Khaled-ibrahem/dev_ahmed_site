@@ -1,0 +1,40 @@
+{
+  "name": "iElectrony Hub",
+  "tagline": "A marketplace for clients and engineers",
+  "description": "Clients find electronics and software engineers, agree on the work in chat, pay in the app and follow the project until delivery.",
+  "categories": ["mobile"],
+  "status": "live",
+  "featured": true,
+  "order": 3,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "engineers.jpg", "alt": "List of recommended engineers with ratings and prices", "type": "poster" },
+    { "src": "portfolio.jpg", "alt": "Engineer profile with country, minimum cost, rating and projects", "type": "poster" },
+    { "src": "chats.jpg", "alt": "All conversations with engineers in one list", "type": "poster" },
+    { "src": "chat.jpg", "alt": "Chat between a client and an engineer before starting a project", "type": "poster" },
+    { "src": "tracking.jpg", "alt": "Project details with progress from payment to completion", "type": "poster" },
+    { "src": "payment.jpg", "alt": "Payment screen with Apple Pay, Link and card options", "type": "poster" },
+    { "src": "notifications.jpg", "alt": "Notifications about project updates", "type": "poster" },
+    { "src": "support.jpg", "alt": "Help center with questions and support cases", "type": "poster" }
+  ],
+  "year": 2026,
+  "role": "Mobile app and backend development",
+  "tech": ["Flutter", "Riverpod", "Supabase", "Firebase", "Stripe"],
+  "problem": "A technical project often moves between a listing site, a chat app and a separate payment, so it is hard for both sides to know what was agreed and what comes next.",
+  "solution": "The app keeps every step in one place: finding an engineer, chat, payment, delivery, support and reviews. Work starts only after payment is confirmed, and both sides always see the project’s current status.",
+  "features": [
+    "Engineer profiles with skills, ratings, languages, gallery and minimum cost",
+    "Chat with text, files, images and audio messages",
+    "Open requests that interested engineers can answer",
+    "In-app payments with Stripe and saved cards",
+    "Project tracking from payment to delivery and review",
+    "Refund requests and a help center with support cases",
+    "Notifications for messages, projects and support"
+  ],
+  "links": {
+    "appStore": "https://apps.apple.com/app/id6762287918",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.hub.ielectrony",
+    "website": "https://ielectronyhub.eg-app.online/"
+  }
+}

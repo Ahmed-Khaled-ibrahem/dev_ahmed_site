@@ -1,0 +1,35 @@
+{
+  "name": "FloraSense",
+  "tagline": "Smart care for every plant",
+  "description": "ESP32 units that water and cool each plant by themselves, with a live web dashboard to monitor and control all of them.",
+  "categories": ["web", "iot"],
+  "status": "open-source",
+  "featured": true,
+  "order": 7,
+  "icon": "icon.png",
+  "cover": "cover.jpg",
+  "screenshots": [
+    { "src": "home.jpg", "alt": "Mobile home screen with the garden summary and a plant card", "type": "phone" },
+    { "src": "details.jpg", "alt": "Plant details on mobile with manual mode and live readings", "type": "phone" },
+    { "src": "home-arabic.jpg", "alt": "Mobile home screen in Arabic with the dark theme", "type": "phone" },
+    { "src": "details-arabic.jpg", "alt": "Plant details in Arabic with automatic mode", "type": "phone" },
+    { "src": "dashboard-details.jpg", "alt": "Desktop plant details with gauges, fan and pump controls and the water tank", "type": "wide" },
+    { "src": "dashboard-garden.jpg", "alt": "Desktop garden overview with the light theme", "type": "wide" }
+  ],
+  "year": 2026,
+  "role": "Firmware and web dashboard development",
+  "tech": ["ESP32", "Arduino C++", "Flutter Web", "Riverpod", "MQTT", "HiveMQ Cloud"],
+  "problem": "Plants need water and cooling at the right time, even when nobody is there to check on them.",
+  "solution": "Each plant gets its own ESP32 unit that reads the soil, air and water tank, then runs a pump and a fan. It keeps working while offline, and every unit appears on the dashboard automatically over MQTT.",
+  "features": [
+    "Automatic watering and cooling, with start and stop limits set for each plant",
+    "Manual control of the pump and fan from the dashboard",
+    "Live soil moisture, temperature, humidity and tank level",
+    "An animated plant that reacts to soil moisture, the pump and the fan",
+    "Low-tank warning and offline detection",
+    "English and Arabic, with light and dark themes"
+  ],
+  "links": {
+    "github": "https://github.com/Ahmed-Khaled-ibrahem/flora_sense"
+  }
+}
